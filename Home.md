@@ -11,6 +11,7 @@ VisualStudioCode を起動する <br>
 <img width="851" height="409" alt="スクリーンショット 2025-07-12 0 31 03" src="https://github.com/user-attachments/assets/859de9af-f909-47d3-b4df-0bd36555d965" />
 
 git clone (コピーしたURL)
+を打ち込む
 
 リモートリポジトリ名：origin
 メインブランチ：main
