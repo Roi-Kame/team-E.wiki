@@ -7,5 +7,5 @@ Welcome to the team-E wiki!
 VisualStudioCode を起動する <br>
 作業するディレクトリを開く(新規ファイル適当に作ってok)<br>
 ターミナルを開く
-<img width="1414" height="680" alt="スクリーンショット 2025-07-12 0 31 03" src="https://github.com/user-attachments/assets/7e8c1e19-ae2a-4464-87f0-1bb37627bacd" />
 
+<img width="851" height="409" alt="スクリーンショット 2025-07-12 0 31 03" src="https://github.com/user-attachments/assets/859de9af-f909-47d3-b4df-0bd36555d965" />
