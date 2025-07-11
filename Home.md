@@ -3,7 +3,7 @@ Welcome to the team-E wiki!
 コラボレーションでメンバーを招待。<br>
 
 <a href="https://www.craftstadium.com/blog/team-development-handson-guide" target="_blank">github使い方資料</a><br>
-/* https://www.craftstadium.com/blog/team-development-handson-guide */<br>
+### https://www.craftstadium.com/blog/team-development-handson-guide<br>
 
 VisualStudioCode を起動する <br>
 作業するディレクトリを開く(新規ファイル適当に作ってok)<br>
