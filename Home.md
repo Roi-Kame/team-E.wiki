@@ -16,3 +16,6 @@ git clone (コピーしたURL)<br>
 
 リモートリポジトリ名：origin<br>
 メインブランチ：main<br>
+
+Issuesを決める
+マイルストーンを作成する
